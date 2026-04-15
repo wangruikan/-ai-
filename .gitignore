@@ -1,0 +1,34 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and editor settings
+.idea/
+.vscode/
+*.iml
+
+# Logs and runtime files
+logs/
+*.log
+
+# Local data stores
+*.sqlite
+*.sqlite-journal
+*.db
+
+# Virtual environments and local env files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
